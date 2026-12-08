@@ -1,0 +1,2 @@
+# The analysis plan keeps its original CRLF line endings: never convert them.
+analysis_plan.md -text

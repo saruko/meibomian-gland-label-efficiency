@@ -1,0 +1,17 @@
+# analysis_plan.md 7.1。Python 3.12、uv で作る。plan1/.venv_gpu（torch 2.11.0+cu128、peft 0.21.2）が出発点
+# torch は CUDA 版を別に入れる（例：uv pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128）
+torch==2.11.0
+peft==0.21.2
+transformers>=5,<6
+segmentation-models-pytorch==0.5.0
+nnunetv2==2.8.1            # torch 2.11／numpy 2.x で動かなければ .venv_nnunet に分ける
+monai==1.6.1
+albumentations
+scikit-image
+pingouin
+openpyxl
+pandas
+numpy
+pillow
+matplotlib
+pytest

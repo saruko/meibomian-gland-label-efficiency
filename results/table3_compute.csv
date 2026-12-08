@@ -1,0 +1,5 @@
+model,trainable_params,iters,train_minutes_full,device_full,peak_gpu_mb_full,infer_ms,infer_runs
+nnunet,126037934,62500,166.23,NVIDIA GeForce RTX 5080,,,0
+unet,24436369,3000,5.45,NVIDIA GeForce RTX 5080,2157.0,15.824770452440827,21
+sam2,4724933,3000,15.21,NVIDIA GeForce RTX 5080,9707.0,42.383902595264814,21
+dino,4715201,6000,25.77,NVIDIA GeForce RTX 5080,6679.0,30.324860285715356,21

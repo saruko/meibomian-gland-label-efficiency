@@ -1,0 +1,4 @@
+model,iters,mean_val_dice
+dino,6000,0.797
+sam2,3000,0.7995
+unet,3000,0.7912

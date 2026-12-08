@@ -1,0 +1,5 @@
+split,images,groups,upper,lower,od,os,rounds_complete,score0,score1,score2,score3,score_missing,gland_ratio_mean,gland_ratio_sd
+train,709,236,334,375,380,329,662,132,444,108,23,2,,
+val,91,34,44,47,47,44,82,20,48,19,4,0,,
+test,200,68,89,111,107,93,195,28,119,40,13,0,0.3097767185294078,0.07850168969252352
+all,1000,338,467,533,534,466,939,180,611,167,40,2,,
